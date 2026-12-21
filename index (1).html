@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>記憶鑰匙 Memory Key</title>
+<meta name="description" content="記憶鑰匙 Memory Key：背不起來？給你一把記憶鑰匙。國一英文單字遊戲與翻牌測驗，每週一個單元，附美式發音，手機就能玩。">
+<meta name="theme-color" content="#1b1006">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1006'/%3E%3Ccircle cx='22' cy='32' r='11' fill='none' stroke='%23f0cf86' stroke-width='5'/%3E%3Cpath d='M33 32h22M47 32v8M53 32v6' stroke='%23f0cf86' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--gold:#f0cf86;--ink:#fff6e3;--soft:#e7d3a8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:16px/1.6 "Noto Serif TC",serif;-webkit-tap-highlight-color:transparent;min-height:100svh;
+background:
+radial-gradient(2px 2px at 12% 18%,#fff8 50%,transparent),radial-gradient(2px 2px at 82% 12%,#fff9 50%,transparent),
+radial-gradient(1.5px 1.5px at 30% 62%,#ffe9b0 50%,transparent),radial-gradient(2px 2px at 68% 84%,#fff7 50%,transparent),
+radial-gradient(1.5px 1.5px at 90% 48%,#ffe9b0 50%,transparent),radial-gradient(1.5px 1.5px at 6% 42%,#fff8 50%,transparent),
+radial-gradient(60px 60px at 18% 9%,#ffd77a2e,transparent),radial-gradient(80px 80px at 86% 30%,#ffd77a22,transparent),
+radial-gradient(70px 70px at 10% 80%,#ffd77a1c,transparent),
+radial-gradient(120% 60% at 50% 18%,#6a4520 0%,#2e1c0c 55%,#140b04 100%) fixed;background-color:#140b04}
+.wrap{max-width:560px;margin:0 auto;padding:40px 16px 30px;text-align:center}
+.key{width:min(46vw,190px);filter:drop-shadow(0 0 18px #f0cf8677)}
+.brand{font:700 15px "Cormorant Garamond",serif;letter-spacing:.32em;color:var(--gold);margin:10px 0 0}
+h1{font:900 clamp(40px,12vw,58px)/1.1 "Noto Serif TC",serif;margin:4px 0 6px;color:#fff;text-shadow:0 2px 20px #000a}
+.slogan{font-weight:600;font-size:clamp(17px,5vw,21px);color:var(--gold);margin:0 0 34px}
+.unit{border:1.5px solid #f0cf8699;border-radius:22px;padding:20px 16px;background:#1a0f0599;box-shadow:0 0 26px #f0cf8622;margin-bottom:20px;text-align:start}
+.top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.unit h2{margin:0;font:700 30px/1 "Cormorant Garamond",serif;color:var(--gold)}
+.new{border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:0 10px;font-size:13px}
+.meta{color:var(--soft);font-size:15px;margin:6px 0 16px}
+.meta b{color:#fff;font:600 19px/1.3 "Cormorant Garamond",serif;display:block}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+a{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:128px;text-decoration:none;border-radius:16px;padding:14px;color:#2a1806;
+border:2px solid var(--gold);box-shadow:0 0 0 3px #00000055,0 0 18px #f0cf8644,inset 0 0 0 4px #ffffff22}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+a b{font:900 21px/1.2 "Noto Serif TC",serif}
+a span{font-size:14px;line-height:1.45}
+.g{background:linear-gradient(160deg,#f6c3aa,#d98a6e 60%,#a95a43)}
+.f{background:linear-gradient(160deg,#9b2235,#5a0d1b 60%,#2a050c);color:#ffe9c4}
+.f b{color:#f0cf86}
+.how{margin-top:30px;text-align:start;border-top:1px solid #f0cf8655;padding-top:18px}
+.how h3{margin:0 0 8px;color:var(--gold);font-size:18px}
+.how ol{margin:0;padding-inline-start:22px;color:var(--soft)}
+footer{color:#bfa77a;font-size:13px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<svg class="key" viewBox="0 0 200 120" role="img" aria-label="金色鑰匙">
+<defs><linearGradient id="gk" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="200" y2="110"><stop offset="0" stop-color="#fff2c6"/><stop offset=".45" stop-color="#f0cf86"/><stop offset="1" stop-color="#b9853c"/></linearGradient></defs>
+<g fill="none" stroke="url(#gk)" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="48" cy="60" r="30" stroke-width="8"/>
+<circle cx="48" cy="60" r="14" stroke-width="4"/>
+<path d="M48 30q-10-14 0-22q10 8 0 22M18 60q-14-10-22 0M48 90q-10 14 0 22q10-8 0-22" stroke-width="3"/>
+<path d="M80 60h104" stroke-width="9"/>
+<path d="M150 60v22h12V68M172 60v16" stroke-width="7"/>
+</g>
+<path d="M48 52l4 8-4 8-4-8z" fill="#fff2c6"/>
+</svg>
+<p class="brand">MEMORY KEY</p>
+<h1>記憶鑰匙</h1>
+<p class="slogan">背不起來？給你一把記憶鑰匙</p>
+<div id="units"></div>
+<div class="how"><h3>怎麼用最好記</h3><ol>
+<li>先用翻牌測驗，看看哪些字還不會</li>
+<li>每天玩一次「單字闖關」的今日任務，大約 5 分鐘</li>
+<li>答錯的字隔天會再出現，睡前再聽一次</li></ol></div>
+<footer>國一英文單字・每週一個單元・AI 合成美式發音<br>學習進度存在自己手機的瀏覽器裡</footer>
+</div>
+<script>
+{
+/* 新增單元：在最上面加一行，並上傳 unitN-game.html、unitN-flip.html */
+const UNITS=[
+  {n:6,title:'There Are Some Elephants Over There',words:34,game:'unit6-game.html',flip:'unit6-flip.html'},
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('units').innerHTML=UNITS.map((u,i)=>`<section class="unit"><div class="top"><h2>Unit ${u.n}</h2>${i===0?'<span class="new">本週</span>':''}</div>
+<p class="meta"><b>${esc(u.title)}</b>${u.words} 個單字</p>
+<div class="links"><a class="g" href="${esc(u.game)}"><b>單字闖關</b><span>5 種玩法，錯的字會一直回來，直到記住</span></a>
+<a class="f" href="${esc(u.flip)}"><b>翻牌測驗</b><span>看中文想英文，翻面聽美式發音</span></a></div></section>`).join('');
+}
+</script>
+</body>
+</html>
